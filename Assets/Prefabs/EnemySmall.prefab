@@ -82,7 +82,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d340a1ab9837d2645b085ca1e3667f3c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  health: 50
+  health: 20
   scoreFromKill: 150
 --- !u!136 &4417458705706766664
 CapsuleCollider:

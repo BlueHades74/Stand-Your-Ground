@@ -7,6 +7,11 @@ public class SpawnEnemies : MonoBehaviour
     [SerializeField] private Transform[] spawns;
     private int enemyToSpawn;
     private int spawnPoint;
+    private bool thousandScore;
+    private bool twoThousandScore;
+    private bool fiveThousandScore;
+    private bool tenThousandScore;
+    private bool fifteenThousandScore;
     [SerializeField] private float spawnWaitTime = 3;
 
     private void OnEnable()
@@ -31,23 +36,33 @@ public class SpawnEnemies : MonoBehaviour
         switch (score / 1000)
         {
             case > 0 and < 2:
+                if (thousandScore) return;
                 spawnWaitTime -= 1;
+                thousandScore = true;
                 break;
 
             case > 1 and < 3:
+                if (twoThousandScore) return;
                 spawnWaitTime -= 0.5f;
+                twoThousandScore = true;
                 break;
 
             case > 4 and < 6:
+                if (fiveThousandScore) return;
                 spawnWaitTime -= 0.5f;
+                fiveThousandScore = true;
                 break;
                 
             case > 9 and < 11:
+                if (tenThousandScore) return;
                 spawnWaitTime -= 0.25f;
+                tenThousandScore = true;
                 break;
 
             case > 14 and < 16:
+                if (fifteenThousandScore) return;
                 spawnWaitTime -= 0.25f;
+                fifteenThousandScore = true;
                 break;
         }
     }

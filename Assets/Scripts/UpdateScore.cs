@@ -28,6 +28,8 @@ public class UpdateScore : MonoBehaviour
 
         score += amount;
         text.text = $"Score: {score}";
+
+        OnScoreUpdated?.Invoke(score);
     }
 
     private void TurnOffScoring()

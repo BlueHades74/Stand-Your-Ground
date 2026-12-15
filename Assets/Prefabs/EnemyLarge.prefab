@@ -34,7 +34,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3939586040394527413, guid: 5ef32253defa4fa46a38d50ee7b1aa0b, type: 3}
       propertyPath: scoreFromKill
-      value: 300
+      value: 400
       objectReference: {fileID: 0}
     - target: {fileID: 4798467565023699736, guid: 5ef32253defa4fa46a38d50ee7b1aa0b, type: 3}
       propertyPath: m_LocalScale.x
